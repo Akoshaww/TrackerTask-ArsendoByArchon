@@ -90,9 +90,9 @@ const App: React.FC = () => {
           setPriority={setPriority}
           addTodo={addTodo}
         />
-        <div className="w-full flex justify-center">
-          <div className="relative w-full max-w-xl">
-            <div className="flex justify-between border-b border-white/10">
+        <div className="w-full flex justify-center pr-5">
+          <div className="relative w-full max-w-xl pr-3">
+            <div className="flex justify-around border-b border-white/10">
               {filters.map((f) => (
                 <button
                   key={f}
@@ -100,7 +100,7 @@ const App: React.FC = () => {
                   data-active={filter === f}
                   className={`
             relative flex-1 pb-3 text-sm font-semibold uppercase
-            text-center transition-colors
+             transition-colors
             ${filter === f
                       ? "bg-linear-to-r from-blue-500 to-blue-700 bg-clip-text text-transparent"
                       : "text-gray-700 hover:text-gray-700"
